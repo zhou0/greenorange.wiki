@@ -1,6 +1,6 @@
 Welcome to the greenorange wiki!
 
-Phones manufactured by RKG Group with brand name qingcheng ("青橙" in Chinese） has two  viruses ( GDownload and adups ) pre-installed as system application as show in this screen-shot
+Phones manufactured by RKG Group ("锐嘉科集团有限公司" in Chinese) with brand name Green Orange ("青橙" in Chinese） has two  viruses ( GDownload and adups ) pre-installed as system application as show in this screen-shot
 
 ![](https://github.com/zhou0/greenorange/blob/master/Screenshot_20190427-123933.png)
 
