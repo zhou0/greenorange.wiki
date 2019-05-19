@@ -2,7 +2,7 @@ Welcome to the greenorange wiki!
 
 Phones manufactured by RKG Group with brand name qingcheng ("青橙" in Chinese） has two  viruses ( GDownload and adups ) pre-installed as system application as show in this screen-shot
 
-![](https://yadi.sk/i/g2OrBBvUF6C2bg)
+![](https://github.com/zhou0/greenorange/blob/master/Screenshot_20190427-123933.png)
 
 These two virus are variants of adups and can be removed by the following command
 
