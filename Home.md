@@ -12,4 +12,4 @@ adb shell pm uninstall -k --user 0 com.ragentek.ypush.service
 
 Your phone is now virus clean.
 
-![](https://yadi.sk/i/w8nUdctFxGJytw)
+![](https://github.com/zhou0/greenorange/blob/master/Screenshot_20190519-090335.png)
